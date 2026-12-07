@@ -50,7 +50,7 @@ pipenv run python chatbot.py
 
 ### Notes
 - **Project 1:** `meta-llama/Llama-3.3-70B-Instruct` is a gated model. Accept its licence on Hugging Face first, or the tokenizer won't download. The prompt limit of 10 tokens is deliberately tiny for the demo; raise it to use the bot for real.
-- **Project 4** expects a PDF called `symptoms.pdf` in the same folder. Use any PDF of your own and change the file name in `main()`.
+- **Project 4** comes with a sample [`symptoms.pdf`](project-04-rag/symptoms.pdf): a short guide to common symptoms, for practice only and not medical advice. Run `rag.py` from inside `project-04-rag`. To use your own documents, put a PDF there and change the file name in `main()`.
 - **Projects 7–8** need PostgreSQL running and an empty database named in `DATABASE_URL`. `checkpointer.setup()` creates the tables on the first run.
 - Never commit your `.env` file. It's already in `.gitignore`.
 

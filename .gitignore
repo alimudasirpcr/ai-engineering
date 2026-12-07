@@ -5,3 +5,4 @@ __pycache__/
 chroma/
 *.pdf
 .vscode/
+!project-04-rag/symptoms.pdf
